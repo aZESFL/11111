@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="bg_page">#F4F6FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_main">#111827</color>
+    <color name="text_sub">#6B7280</color>
+    <color name="taobao_orange">#FF5000</color>
+    <color name="pdd_red">#E02E24</color>
+    <color name="status_ok">#15803D</color>
+    <color name="status_ok_bg">#DCFCE7</color>
+    <color name="status_warn">#B91C1C</color>
+    <color name="status_warn_bg">#FEE2E2</color>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AI搜货助手</string>
+    <string name="accessibility_service_label">AI搜货助手（自动填词）</string>
+    <string name="accessibility_service_desc">用于将你的采购清单逐条填入淘宝 AI / 拼多多 AI 搜索框，帮你快速调出商品列表。不会自动下单或支付。</string>
+</resources>
